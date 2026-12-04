@@ -11524,5 +11524,107 @@
       "volume": 26900984,
       "dollar_vol": 7845133964.0
     }
+  ],
+  "2026-12-04": [
+    {
+      "rank": 1,
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "price": 150.57,
+      "change": -1.15,
+      "change_pct": -0.758,
+      "volume": 262985282,
+      "dollar_vol": 39597693911.0
+    },
+    {
+      "rank": 2,
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
+      "price": 761.1,
+      "change": 41.59,
+      "change_pct": 5.7803,
+      "volume": 34335031,
+      "dollar_vol": 26132392094.0
+    },
+    {
+      "rank": 3,
+      "ticker": "ANT",
+      "name": "Anthropic, PBC",
+      "price": 121.04,
+      "change": 9.26,
+      "change_pct": 8.2841,
+      "volume": 177087870,
+      "dollar_vol": 21434715785.0
+    },
+    {
+      "rank": 4,
+      "ticker": "SNDK",
+      "name": "Sandisk Corporation",
+      "price": 101.12,
+      "change": 11.05,
+      "change_pct": 12.2682,
+      "volume": 146936587,
+      "dollar_vol": 14858227677.0
+    },
+    {
+      "rank": 5,
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "price": 490.43,
+      "change": 32.68,
+      "change_pct": 7.1393,
+      "volume": 28065434,
+      "dollar_vol": 13764130797.0
+    },
+    {
+      "rank": 6,
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "price": 346.85,
+      "change": -4.1,
+      "change_pct": -1.1683,
+      "volume": 33063171,
+      "dollar_vol": 11467960861.0
+    },
+    {
+      "rank": 7,
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "price": 424.76,
+      "change": 0.17,
+      "change_pct": 0.04,
+      "volume": 24072209,
+      "dollar_vol": 10224911495.0
+    },
+    {
+      "rank": 8,
+      "ticker": "MSFT",
+      "name": "Microsoft Corporation",
+      "price": 467.11,
+      "change": -9.43,
+      "change_pct": -1.9789,
+      "volume": 20273463,
+      "dollar_vol": 9469937302.0
+    },
+    {
+      "rank": 9,
+      "ticker": "SPCX",
+      "name": "Space Exploration Technologies ",
+      "price": 138.74,
+      "change": -1.13,
+      "change_pct": -0.8079,
+      "volume": 67577413,
+      "dollar_vol": 9375690280.0
+    },
+    {
+      "rank": 10,
+      "ticker": "PANW",
+      "name": "Palo Alto Networks, Inc.",
+      "price": 461.91,
+      "change": 57.33,
+      "change_pct": 14.1703,
+      "volume": 19994500,
+      "dollar_vol": 9235659495.0
+    }
   ]
 }
