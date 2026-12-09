@@ -11830,5 +11830,107 @@
       "volume": 21884812,
       "dollar_vol": 9381800056.0
     }
+  ],
+  "2026-12-09": [
+    {
+      "rank": 1,
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "price": 129.86,
+      "change": -1.01,
+      "change_pct": -0.7718,
+      "volume": 229869305,
+      "dollar_vol": 29850827947.0
+    },
+    {
+      "rank": 2,
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
+      "price": 665.15,
+      "change": -12.97,
+      "change_pct": -1.9126,
+      "volume": 24695853,
+      "dollar_vol": 16426446623.0
+    },
+    {
+      "rank": 3,
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "price": 364.7,
+      "change": -3.42,
+      "change_pct": -0.929,
+      "volume": 40216137,
+      "dollar_vol": 14666825164.0
+    },
+    {
+      "rank": 4,
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "price": 354.05,
+      "change": 4.59,
+      "change_pct": 1.3135,
+      "volume": 37178375,
+      "dollar_vol": 13163003669.0
+    },
+    {
+      "rank": 5,
+      "ticker": "MSFT",
+      "name": "Microsoft Corporation",
+      "price": 476.88,
+      "change": 18.31,
+      "change_pct": 3.9928,
+      "volume": 26398709,
+      "dollar_vol": 12589016348.0
+    },
+    {
+      "rank": 6,
+      "ticker": "ANT",
+      "name": "Anthropic, PBC",
+      "price": 116.8,
+      "change": 1.12,
+      "change_pct": 0.9682,
+      "volume": 98278166,
+      "dollar_vol": 11478889789.0
+    },
+    {
+      "rank": 7,
+      "ticker": "META",
+      "name": "Meta Platforms, Inc.",
+      "price": 660.62,
+      "change": 10.02,
+      "change_pct": 1.5401,
+      "volume": 16800672,
+      "dollar_vol": 11098859937.0
+    },
+    {
+      "rank": 8,
+      "ticker": "SPCX",
+      "name": "Space Exploration Technologies ",
+      "price": 135.125,
+      "change": 6.925,
+      "change_pct": 5.4017,
+      "volume": 79673300,
+      "dollar_vol": 10765854662.0
+    },
+    {
+      "rank": 9,
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc.",
+      "price": 284.55,
+      "change": -3.2,
+      "change_pct": -1.1121,
+      "volume": 29857520,
+      "dollar_vol": 8495957316.0
+    },
+    {
+      "rank": 10,
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "price": 418.96,
+      "change": -9.73,
+      "change_pct": -2.2697,
+      "volume": 19587355,
+      "dollar_vol": 8206318251.0
+    }
   ]
 }
