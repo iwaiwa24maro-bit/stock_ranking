@@ -11932,5 +11932,107 @@
       "volume": 19587355,
       "dollar_vol": 8206318251.0
     }
+  ],
+  "2026-12-10": [
+    {
+      "rank": 1,
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
+      "price": 739.08,
+      "change": 74.0254,
+      "change_pct": 11.1307,
+      "volume": 49170619,
+      "dollar_vol": 36341021091.0
+    },
+    {
+      "rank": 2,
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "price": 132.82,
+      "change": 2.96,
+      "change_pct": 2.2794,
+      "volume": 258616084,
+      "dollar_vol": 34349388277.0
+    },
+    {
+      "rank": 3,
+      "ticker": "SPCX",
+      "name": "Space Exploration Technologies ",
+      "price": 137.98,
+      "change": 2.855,
+      "change_pct": 2.1129,
+      "volume": 116886307,
+      "dollar_vol": 16127972640.0
+    },
+    {
+      "rank": 4,
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "price": 349.02,
+      "change": -15.68,
+      "change_pct": -4.2994,
+      "volume": 38122055,
+      "dollar_vol": 13305359636.0
+    },
+    {
+      "rank": 5,
+      "ticker": "MSFT",
+      "name": "Microsoft Corporation",
+      "price": 457.89,
+      "change": -18.99,
+      "change_pct": -3.9821,
+      "volume": 25984857,
+      "dollar_vol": 11898206172.0
+    },
+    {
+      "rank": 6,
+      "ticker": "SNDK",
+      "name": "Sandisk Corporation",
+      "price": 93.42,
+      "change": 3.82,
+      "change_pct": 4.2634,
+      "volume": 115700458,
+      "dollar_vol": 10808736786.0
+    },
+    {
+      "rank": 7,
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "price": 316.37,
+      "change": 4.33,
+      "change_pct": 1.3876,
+      "volume": 34105660,
+      "dollar_vol": 10790007654.0
+    },
+    {
+      "rank": 8,
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "price": 352.27,
+      "change": -1.78,
+      "change_pct": -0.5028,
+      "volume": 30576722,
+      "dollar_vol": 10771261859.0
+    },
+    {
+      "rank": 9,
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "price": 437.85,
+      "change": 18.89,
+      "change_pct": 4.5088,
+      "volume": 23872123,
+      "dollar_vol": 10452409056.0
+    },
+    {
+      "rank": 10,
+      "ticker": "ANT",
+      "name": "Anthropic, PBC",
+      "price": 118.47,
+      "change": 1.67,
+      "change_pct": 1.4298,
+      "volume": 73879320,
+      "dollar_vol": 8752483040.0
+    }
   ]
 }
