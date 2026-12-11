@@ -12034,5 +12034,107 @@
       "volume": 73879320,
       "dollar_vol": 8752483040.0
     }
+  ],
+  "2026-12-11": [
+    {
+      "rank": 1,
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "price": 126.34,
+      "change": 0.77,
+      "change_pct": 0.6132,
+      "volume": 30959833,
+      "dollar_vol": 3911465301.0
+    },
+    {
+      "rank": 2,
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
+      "price": 740.44,
+      "change": 30.67,
+      "change_pct": 4.3207,
+      "volume": 4812762,
+      "dollar_vol": 3563561495.0
+    },
+    {
+      "rank": 3,
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc.",
+      "price": 268.52,
+      "change": -3.46,
+      "change_pct": -1.2722,
+      "volume": 5255803,
+      "dollar_vol": 1411288222.0
+    },
+    {
+      "rank": 4,
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "price": 337.0,
+      "change": 14.34,
+      "change_pct": 4.4443,
+      "volume": 4053610,
+      "dollar_vol": 1366066570.0
+    },
+    {
+      "rank": 5,
+      "ticker": "META",
+      "name": "Meta Platforms, Inc.",
+      "price": 672.325,
+      "change": 22.985,
+      "change_pct": 3.5397,
+      "volume": 1895238,
+      "dollar_vol": 1274215888.0
+    },
+    {
+      "rank": 6,
+      "ticker": "AES",
+      "name": "The AES Corporation",
+      "price": 15.04,
+      "change": 0,
+      "change_pct": 0,
+      "volume": 74496917,
+      "dollar_vol": 1120433632.0
+    },
+    {
+      "rank": 7,
+      "ticker": "SNDK",
+      "name": "Sandisk Corporation",
+      "price": 86.0546,
+      "change": 0.6146,
+      "change_pct": 0.7193,
+      "volume": 11397526,
+      "dollar_vol": 980809541.0
+    },
+    {
+      "rank": 8,
+      "ticker": "SPCX",
+      "name": "Space Exploration Technologies ",
+      "price": 138.98,
+      "change": -0.24,
+      "change_pct": -0.1724,
+      "volume": 6474958,
+      "dollar_vol": 899889663.0
+    },
+    {
+      "rank": 9,
+      "ticker": "ANT",
+      "name": "Anthropic, PBC",
+      "price": 117.63,
+      "change": 1.43,
+      "change_pct": 1.2305,
+      "volume": 7345266,
+      "dollar_vol": 864023640.0
+    },
+    {
+      "rank": 10,
+      "ticker": "GOOG",
+      "name": "Alphabet Inc.",
+      "price": 265.22,
+      "change": -3.12,
+      "change_pct": -1.1626,
+      "volume": 3106007,
+      "dollar_vol": 823775177.0
+    }
   ]
 }
