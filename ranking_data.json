@@ -12136,5 +12136,107 @@
       "volume": 3106007,
       "dollar_vol": 823775177.0
     }
+  ],
+  "2026-12-12": [
+    {
+      "rank": 1,
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "price": 127.53,
+      "change": 1.96,
+      "change_pct": 1.5609,
+      "volume": 273731713,
+      "dollar_vol": 34909005359.0
+    },
+    {
+      "rank": 2,
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
+      "price": 756.75,
+      "change": 46.98,
+      "change_pct": 6.619,
+      "volume": 43555775,
+      "dollar_vol": 32960832731.0
+    },
+    {
+      "rank": 3,
+      "ticker": "SPCX",
+      "name": "Space Exploration Technologies ",
+      "price": 144.76,
+      "change": 5.54,
+      "change_pct": 3.9793,
+      "volume": 220859816,
+      "dollar_vol": 31971666964.0
+    },
+    {
+      "rank": 4,
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "price": 350.8,
+      "change": 28.14,
+      "change_pct": 8.7212,
+      "volume": 59666364,
+      "dollar_vol": 20930960491.0
+    },
+    {
+      "rank": 5,
+      "ticker": "ANT",
+      "name": "Anthropic, PBC",
+      "price": 121.64,
+      "change": 5.44,
+      "change_pct": 4.6816,
+      "volume": 138306097,
+      "dollar_vol": 16823553639.0
+    },
+    {
+      "rank": 6,
+      "ticker": "META",
+      "name": "Meta Platforms, Inc.",
+      "price": 687.34,
+      "change": 38.0,
+      "change_pct": 5.8521,
+      "volume": 22297686,
+      "dollar_vol": 15326091495.0
+    },
+    {
+      "rank": 7,
+      "ticker": "SHOP",
+      "name": "Shopify Inc.",
+      "price": 161.28,
+      "change": 15.08,
+      "change_pct": 10.3146,
+      "volume": 87872139,
+      "dollar_vol": 14172018578.0
+    },
+    {
+      "rank": 8,
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "price": 338.65,
+      "change": -2.78,
+      "change_pct": -0.8142,
+      "volume": 41328814,
+      "dollar_vol": 13996002861.0
+    },
+    {
+      "rank": 9,
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc.",
+      "price": 268.85,
+      "change": -3.13,
+      "change_pct": -1.1508,
+      "volume": 44913763,
+      "dollar_vol": 12075065183.0
+    },
+    {
+      "rank": 10,
+      "ticker": "MSFT",
+      "name": "Microsoft Corporation",
+      "price": 439.91,
+      "change": -1.69,
+      "change_pct": -0.3827,
+      "volume": 26952546,
+      "dollar_vol": 11856694511.0
+    }
   ]
 }
