@@ -12442,5 +12442,107 @@
       "volume": 23622400,
       "dollar_vol": 9821957696.0
     }
+  ],
+  "2026-12-17": [
+    {
+      "rank": 1,
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "price": 123.28,
+      "change": 4.06,
+      "change_pct": 3.4055,
+      "volume": 304905155,
+      "dollar_vol": 37588707508.0
+    },
+    {
+      "rank": 2,
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
+      "price": 801.79,
+      "change": 58.53,
+      "change_pct": 7.8748,
+      "volume": 42403404,
+      "dollar_vol": 33998625293.0
+    },
+    {
+      "rank": 3,
+      "ticker": "ANT",
+      "name": "Anthropic, PBC",
+      "price": 131.4,
+      "change": 2.18,
+      "change_pct": 1.687,
+      "volume": 142323792,
+      "dollar_vol": 18701346269.0
+    },
+    {
+      "rank": 4,
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "price": 326.57,
+      "change": -1.11,
+      "change_pct": -0.3387,
+      "volume": 54126911,
+      "dollar_vol": 17676225325.0
+    },
+    {
+      "rank": 5,
+      "ticker": "SPCX",
+      "name": "Space Exploration Technologies ",
+      "price": 147.21,
+      "change": -2.04,
+      "change_pct": -1.3668,
+      "volume": 117479173,
+      "dollar_vol": 17294109057.0
+    },
+    {
+      "rank": 6,
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "price": 454.45,
+      "change": 38.66,
+      "change_pct": 9.298,
+      "volume": 30016085,
+      "dollar_vol": 13640809828.0
+    },
+    {
+      "rank": 7,
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "price": 360.68,
+      "change": 10.73,
+      "change_pct": 3.0661,
+      "volume": 36228033,
+      "dollar_vol": 13066726942.0
+    },
+    {
+      "rank": 8,
+      "ticker": "MSFT",
+      "name": "Microsoft Corporation",
+      "price": 422.29,
+      "change": 0.01,
+      "change_pct": 0.0024,
+      "volume": 30847529,
+      "dollar_vol": 13026603021.0
+    },
+    {
+      "rank": 9,
+      "ticker": "AMZN",
+      "name": "Amazon.com, Inc.",
+      "price": 250.29,
+      "change": -0.58,
+      "change_pct": -0.2312,
+      "volume": 49478511,
+      "dollar_vol": 12383976518.0
+    },
+    {
+      "rank": 10,
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "price": 363.56,
+      "change": -2.62,
+      "change_pct": -0.7155,
+      "volume": 27153540,
+      "dollar_vol": 9871941002.0
+    }
   ]
 }
